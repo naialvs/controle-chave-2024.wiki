@@ -47,6 +47,13 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 ## 4.1 Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar a posse de chaves do instituto, utilizando um cronograma semanal, onde será notificado o aluno responsável pelas chaves naquele dia, onde pode ser encontrada e se está permitida pela gestão do instituto. O leitor vai fazer a identificação aluno através da matrícula, dessa forma os respectivos responsáveis receberão um SMS informando o aluno responsável.
 
+
+
+
+
+
+
+
 Pages 4
 Find a page…
 [Home](https://github.com/mcsaa/nome_projeto/wiki)
