@@ -46,34 +46,3 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 # 4. Visão geral do produto
 ## 4.1 Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar a posse de chaves do instituto, utilizando um cronograma semanal, onde será notificado o aluno responsável pelas chaves naquele dia, onde pode ser encontrada e se está permitida pela gestão do instituto. O leitor vai fazer a identificação aluno através da matrícula, dessa forma os respectivos responsáveis receberão um SMS informando o aluno responsável.
-
-
-
-
-
-
-
-
-Pages 4
-Find a page…
-[Home](https://github.com/mcsaa/nome_projeto/wiki)
-[Backlog do Produto](https://github.com/mcsaa/nome_projeto/wiki/Backlog-do-Produto)
-[Documento de Arquitetura](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Arquitetura)
-[Documento de Visao](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao)
-[1. Introdução](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#1-introdu%C3%A7%C3%A3o)
-[1.1 Propósito do Documento](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#11-prop%C3%B3sito-do-documento)
-[1.2 Escopo do Projeto](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#12-escopo-do-projeto)
-[2. Posição](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#2-posi%C3%A7%C3%A3o)
-[2.1 Oportunidade de Negócios](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#21-oportunidade-de-neg%C3%B3cios)
-[2.2 Instrução do problema](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#22-instru%C3%A7%C3%A3o-do-problema)
-[2.3 Instrução de posição do produto](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)
-[3 Descrições da parte interessada](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#3-descri%C3%A7%C3%B5es-da-parte-interessada)
-[3.1 Resumo da parte interessada](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#31-resumo-da-parte-interessada)
-[3.2 Principais necessidades da parte interessada](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#32-principais-necessidades-da-parte-interessada)
-[4 Visão geral do produto](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#4-vis%C3%A3o-geral-do-produto)
-[4.1 Perspectiva do Produto](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#41-perspectiva-do-produto)
-Clone this wiki locally
-https://github.com/mcsaa/nome_projeto.wiki.git
-Footer
-
-
