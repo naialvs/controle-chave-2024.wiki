@@ -10,3 +10,16 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![Diagrama sem nome drawio](https://github.com/naialvs/controle-chave-2024/assets/165203366/497fcde9-c1b8-4b3a-b251-a8cbbe7b1df6)
 
 ## 2.1 Atores de Caso de Uso
+|Atores|Descrição|
+|------|---------|
+|**Usuário**|É o perfil comum de acesso ao sistema: alunos e terceirizados.|
+|**Servidor**|Docentes e Técnicos Administrativos.| 
+|**Vigilante**|Perfil responsável por gerenciar posse das chaves.|
+
+## 2.2 Descrições de Casos de Uso
+|Caso de uso|Descrição|
+|-----------|---------|
+|UC01 Solicitar posse da chave|o usuário solicita ao sistema os dados da chave que precisa no momento.|
+|UCO2 Consultar posse da chave|ao fornecer os dados, o usuário consulta com quem está a chave solicitada.|
+|UC03 Cadastrar posse da chave|após verificar, o vigilante faz o cadastro.|
+|UC04 
