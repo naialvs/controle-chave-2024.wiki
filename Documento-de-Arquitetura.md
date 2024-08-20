@@ -32,4 +32,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
 ## 3.2.1 Cartão CRC
-![](/home/aluno/Imagens/Captura de tela de 2024-08-20 16-07-41.png)
+![Captura de tela de 2024-08-20 16-07-41](https://github.com/user-attachments/assets/3f0c26d8-c575-41df-bf36-591f7ba990aa)
+
