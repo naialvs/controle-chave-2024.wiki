@@ -27,7 +27,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 3. Visão Lógico
 ## 3.1 Classe
-
+![](/home/aluno/Downloads/Diagrama sem nome.drawio.png)
 ## 3.2 Colaboração entre Classes
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
