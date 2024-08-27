@@ -32,7 +32,25 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.2 Colaboração entre Classes
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
-## 3.2.1 Cartão CRC
+### 3.2.1 Cartão CRC
 ![Captura de tela de 2024-08-20 16-30-12](https://github.com/user-attachments/assets/572bf169-17e2-4d61-a1ea-2b87c7009eb9)
+
+### 3.2.2 Lógica das Responsabilidades
+**Classe**: Posse
+
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+- Verificar se o usuário(matrícula) existe.
+- Criar objeto usuário.
+- Verificar se a chave(código) existe.
+- Criar objeto chave.
+- Verificar se a chave está disponível.
+- Verificar se o usuário tem autorização.
+- Adicionar data de entrega da chave.
+- Mudar a chave para indisponível.
+
+**Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
+- Verificar se a chave existe.
+- Adicionar data de de devolução da chave
+- Mudar a chave para disponível. 
 
 
