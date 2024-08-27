@@ -64,6 +64,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 - Retornar as posses que estão em aberto.
 
 **Responsabilidade**: notificação() - gerar notificação para todos os usuários que não devolveram as chaves
--
+- Verificar se a chave foi devolvida, se não, notificar o usuário sobre a data da devolução.
 
 **Responsabilidade**: transferir() - transferir a posse de uma chave para outro usuário.
+- Verificar se a chave existe.
+- Verificar usuário que está com a posse.
+- Fazer a transferência para outro usuário.
