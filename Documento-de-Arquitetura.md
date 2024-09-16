@@ -19,8 +19,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrições de Casos de Uso
 |Caso de uso|Descrição|
 |-----------|---------|
-|UC01 Solicitar posse da chave|o usuário solicita ao sistema os dados da chave que precisa no momento.|
-|UCO2 Consultar posse da chave|ao fornecer os dados, o usuário consulta com quem está a chave solicitada.|
+|UC01 Solicitar posse da chave|o usuário solicita ao sistema a posse da chave desejada.|
+|UCO2 Consultar posse da chave|ao solicitar, o usuário consulta se a chave está disponível ou se já está reservada.|
 |UC03 Cadastrar posse da chave|após verificar, o vigilante faz o cadastro.|
 |UC04 Retirar posse da chave| retirar a autorização do usuário sobre a chave.|
 |UC05 Transferir posse da chave| transfere de um usuário para o outro.|
